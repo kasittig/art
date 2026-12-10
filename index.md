@@ -1,0 +1,60 @@
+# Karen Sittig — Interactive & Sacred Art Portfolio
+
+I am an interactive artist, systems designer, and community facilitator exploring how everyday objects, decentralized rituals, and quiet reflection in nature can re-inspire wonder and human connection.
+
+* [Office Depot](#office-depot)
+* [Sparklepony Express](#sparklepony-express)
+* [Oryx Does Art](#oryx-does-art)
+* [Grants & Permanent Archives](#grants-and-archives)
+
+---
+
+<a id="office-depot"></a>
+## Office Depot (2022–2025)
+*Firefly — Bethel, VT*
+
+Conceived, constructed, and solo-operated four thematically distinct, week-long iterations of an off-grid installation centering **The Replicator**—a Brother HL2280DW laser printer staged in the Vermont woods. By presenting an ordinary office machine as an altar of everyday technological awe, the installation invited participants into communal print and photocopying rituals, re-inspiring appreciation for the magic in technology that we usually take for granted.
+
+Each year featured newly fabricated signage, a reimagined physical layout, and an internal timeline beginning at the Unix epoch (**January 1, 1970**), advancing one decade per installation:
+
+* **2022 — The 1970s (Genesis):** In the beginning, there were only office supplies and the printer, and we had not yet learned to photocopy ourselves. Then, we saw our friend photocopy her boobs, and The Replicator came into being. *(Unfortunately, no photographic evidence survives.)*
+* **2023 — The 1980s (Exodus):** Overworked clerks rebelled against the cubicle, photocopied their butts, and fled down a woodland path ("flying to Paris") into the promised land of *La Galerie Flasheuse* to hang their breakthrough art.
+* **2024 — The 1990s (Numbers):** Unto every soul was given $1,000 freely, yet none were compelled to trade. A Magic 8 Ball, a dartboard, and dice ruled a simple woodland Stock Exchange, and participation was voluntary, wherein dollars had no real value but **BUG** went to $0 after the effigy lit on fire.
+* **2025 — The 2000s (Revelation):** We took no thought for the Y2K bug and were rewarded with salvation. Now free from professional responsibilities, the financial system, and remembering to photograph our art, only The Replicator in her purified temple remains.
+
+---
+
+<a id="sparklepony-express"></a>
+## Sparklepony Express (2023–Present)
+*8+ Burning Man Regional Events*
+
+Shepherded a beloved participatory postal service from an unsustainable, shift-dependent centralized model into a self-sustaining, distributed peer-to-peer network. By designing a lightweight asynchronous delivery protocol, recruiting volunteer postmasters across 8+ regional events, and co-running an annual community postcard art competition, the network grew into a resilient community ritual capable of running independently even at events I do not attend.
+
+**Appearances (2023–2026):** Firefly (2023, 2024, 2025) · PortalBurn (2024) · NECTR (2024, 2025, 2026\*) · Frostburn (2026) · Luna Burn (2026\*\*)  
+*\*Led by collaborator.*  
+*\*\*Operated by local volunteer postmasters using our shared protocol and materials without assistance or oversight.*
+
+---
+
+<a id="oryx-does-art"></a>
+## Oryx Does Art (2023–Present)
+*10+ International Events*
+
+Fabricated a series of hollow, illuminated waxed canvas and plywood animal lanterns—including free-built jellyfish, custom-patterned bees (*Bee Together*), and a modular 4-foot cat (*A Friend in the Dark*) engineered to pack down for travel. Installed across 10+ international events, these sculptures create quiet spaces that inspire serenity, low-pressure companionship, peaceful community gathering, and a love of nature.
+
+---
+
+<a id="grants-and-archives"></a>
+## Grants & Permanent Archives
+
+**Sparklepony Express (4x Art Grant Recipient)** – Bethel, VT; Coventry, CT; Masontown, WV  *(July 2024 – Feb 2026)*
+* **A Friend in the Dark** *(Art Grant)* — Masontown, WV *(Feb 2024)*
+* **2022 Safety Volunteer Gift** *(Burning Man Project Archive)* — Accessioned into the permanent historical archive *(Nov 2023)*
+* **Float On** *(Art Grant)* — Coventry, CT *(Oct 2023)*
+* **Bowl of Paperclips** *(Art Grant)* — Bethel, VT *(July 2022)*
+
+![Bowl of Paperclips](images/bowl_of_paperclips.jpeg)
+
+---
+
+* [Back to Top](#karen-sittig--interactive--sacred-art-portfolio) · [Email](mailto:oryxdoesart@gmail.com)
