@@ -48,13 +48,24 @@ Fabricated a series of hollow, illuminated waxed canvas and plywood animal lante
 ## Grants & Permanent Archives
 
 **Sparklepony Express (4x Art Grant Recipient)** – Bethel, VT; Coventry, CT; Masontown, WV  *(July 2024 – Feb 2026)*
+* **Bee Together** *(Art Grant*) - Coventry, CT *(Oct 2025)*
 * **A Friend in the Dark** *(Art Grant)* — Masontown, WV *(Feb 2024)*
 * **2022 Safety Volunteer Gift** *(Burning Man Project Archive)* — Accessioned into the permanent historical archive *(Nov 2023)*
 * **Float On** *(Art Grant)* — Coventry, CT *(Oct 2023)*
 * **Bowl of Paperclips** *(Art Grant)* — Bethel, VT *(July 2022)*
+* **NCGH** *(2x Art Grant Recipient)* — Somerville, MA; Coventry, CT *(Nov 2019, Oct 2021)*
 
 ![Bowl of Paperclips](images/bowl_of_paperclips.jpeg)
 
 ---
 
 * [Back to Top](#karen-sittig--interactive--sacred-art-portfolio) · [Email](mailto:oryxdoesart@gmail.com)
+
+<style>
+  img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px; /* subtle rounded corners */
+  }
+</style>
