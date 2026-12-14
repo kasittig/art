@@ -16,7 +16,13 @@ I am an interactive artist, systems designer, and community facilitator explorin
 
 Shepherded a beloved participatory postal service from an unsustainable, shift-dependent centralized model into a self-sustaining, distributed peer-to-peer network. By designing a lightweight asynchronous delivery protocol, recruiting volunteer postmasters across 8+ regional events, and co-running an annual community postcard art competition, the network grew into a resilient community ritual capable of running independently even at events I do not attend.
 
-**Appearances (2023–2026):** Firefly (2023, 2024, 2025) · PortalBurn (2024) · NECTR (2024, 2025, 2026\*) · Frostburn (2026) · Luna Burn (2026\*\*)  
+### Appearances
+* Firefly (2023, 2024, 2025)
+* Frostburn (2026)
+* Luna Burn (2026\*\*)
+* NECTR (2024, 2025, 2026\*)
+* PortalBurn (2024)
+
 *\*Led by collaborator.*  
 *\*\*Operated by local volunteer postmasters using our shared protocol and materials without assistance or oversight.*
 
@@ -27,6 +33,21 @@ Shepherded a beloved participatory postal service from an unsustainable, shift-d
 *10+ International Events*
 
 Fabricated a series of hollow, illuminated waxed canvas and plywood animal lanterns—including free-built jellyfish, custom-patterned bees (*Bee Together*), and a modular 4-foot cat (*A Friend in the Dark*) engineered to pack down for travel. Installed across 10+ international events, these sculptures create quiet spaces that inspire serenity, low-pressure companionship, peaceful community gathering, and a love of nature.
+
+### Appearances
+* *A friend in the dark*
+  * Frostburn (2024) (granted)
+  * SideBurn (2024)
+  * Firefly (2024)
+  * Luna Burn (2026)
+  * Somerville Open Studios (2026)
+  * FIGMENT Boston (2026)
+* *Bee Together*
+  * NECTR (2025) (granted)
+  * Night Market (Nov 2025)
+* *Float On*
+  * NECTR (2023) (granted)
+  * Frostburn (2024)
 
 ---
 
