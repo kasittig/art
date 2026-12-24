@@ -1,9 +1,9 @@
 ---
-title: Karen Sittig - Interactive & Sacred Art Portfolio
+title: Karen Sittig - Interactive and Sacred Art Portfolio
 description: Artworks by Karen Sittig, a Boston-based interactive and performance artist.
 ---
 
-# Karen Sittig — Interactive & Sacred Art Portfolio
+# Karen Sittig — Interactive and Sacred Art Portfolio
 
 I am an interactive artist, systems designer, and community facilitator exploring how everyday objects, decentralized rituals, and quiet reflection in nature can re-inspire wonder and human connection.
 
@@ -11,7 +11,7 @@ I am an interactive artist, systems designer, and community facilitator explorin
 * [Oryx Does Art](#oryx-does-art)
 * [The Flamingo Lounge](#tfl)
 * [Office Depot](#office-depot)
-* [Grants & Permanent Archives](#grants-and-archives)
+* [Grants and Permanent Collections](#grants-and-archives)
 
 ---
 
@@ -80,7 +80,7 @@ Each year featured newly fabricated signage, a reimagined physical layout, and a
 ---
 
 <a id="grants-and-archives"></a>
-## Grants and Collections
+## Grants and Permanent Collections
 
 ### Grants
 * *Sparklepony Express* (5x recipient)
