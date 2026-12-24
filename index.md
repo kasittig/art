@@ -1,3 +1,8 @@
+---
+title: Karen Sittig - Interactive & Sacred Art Portfolio
+description: Artworks by Karen Sittig, a Boston-based interactive and performance artist.
+---
+
 # Karen Sittig — Interactive & Sacred Art Portfolio
 
 I am an interactive artist, systems designer, and community facilitator exploring how everyday objects, decentralized rituals, and quiet reflection in nature can re-inspire wonder and human connection.
