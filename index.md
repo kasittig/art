@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="_dtz7Ut4OC6D7w72WwcuK90dFLvAYh--43SEdWplTFw" />
+
 # Karen Sittig — Interactive & Sacred Art Portfolio
 
 I am an interactive artist, systems designer, and community facilitator exploring how everyday objects, decentralized rituals, and quiet reflection in nature can re-inspire wonder and human connection.
