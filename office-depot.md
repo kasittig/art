@@ -9,6 +9,8 @@ title: "Office Depot"
 
 Conceived, constructed, and solo-operated four thematically distinct, week-long iterations of an off-grid installation centering **The Replicator**—a Brother HL2280DW laser printer staged in the Vermont woods. By presenting an ordinary office machine as an altar of everyday technological awe, the installation invited participants into communal print and photocopying rituals, re-inspiring appreciation for the magic in technology that we usually take for granted.
 
+The Replicator invited visitors to make faces, press elbows to the glass, and discover that certain body parts are funnier in black and white.
+
 <details>
 <summary>Project photos</summary>
 
