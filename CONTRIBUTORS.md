@@ -10,4 +10,4 @@ Portfolio owner, artist, and author. Karen conceived, built, and facilitated the
 
 ## Codex, Karen’s AI intern
 
-Helped organize and build the portfolio site. Codex reviewed and selected project photos, prepared smaller web images with alt text and lazy loading, and added collapsible galleries for easier browsing. It formatted Karen’s source materials into standalone pages, linked proposals to the relevant grants, and added maps, project documentation, and writing to the site. It also checked local links and set up Git ignores for editing files and full-resolution photo copies.
+Helped organize and build the portfolio site. Codex reviewed and selected project photos, prepared smaller web images with alt text and lazy loading, and added collapsible galleries for easier browsing. It formatted Karen’s source materials into standalone pages, linked proposals to the relevant grants, and added maps, project documentation, and writing to the site. It also set up Git ignores for editing files and full-resolution photo copies, deployed the portfolio to GitHub Pages, and verified links and assets on the live site.

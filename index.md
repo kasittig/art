@@ -159,7 +159,7 @@ Each year featured newly fabricated signage, a reimagined physical layout, and a
 
 * [Back to Top](#top) · [Email](mailto:oryxdoesart@gmail.com)
 
-Site credits: Codex, Karen’s AI intern, helped prepare images, format archival materials, and build these pages. [See all contributors](CONTRIBUTORS.md).
+Codex, Karen’s AI intern, helped prepare images, format archival materials, build and deploy the site, and verify its live links. [See all contributors](CONTRIBUTORS.md).
 
 <style>
   img {
