@@ -1,0 +1,28 @@
+# Local editor and macOS files
+/.idea/
+.DS_Store
+
+# Local Jekyll build output
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Full-resolution source photos. The site uses images/web/.
+/images/*.[hH][eE][iI][cC]
+/images/a-friend-in-the-dark-frostburn-profile.png
+/images/a-friend-in-the-dark-frostburn-snow.png
+/images/a-friend-in-the-dark-open-studios.jpg
+/images/a-friend-in-the-dark-outdoor-display.jpg
+/images/a-friend-in-the-dark-sideburn-with-visitor.jpg
+/images/bee-together-daylight.jpg
+/images/bee-together-illuminated.jpg
+/images/bee-together-woodland-installation.jpg
+/images/float-on-at-dusk.jpg
+/images/float-on-illuminated.jpg
+/images/office-depot-the-replicator.jpg
+/images/office-depot-woodland-sign.jpg
+/images/sparklepony-express-decorated-mail-station.jpg
+/images/sparklepony-express-illuminated-sign.jpg
+/images/sparklepony-express-mail-delivery.jpg
+/images/sparklepony-express-woodland-mailbox.jpg
