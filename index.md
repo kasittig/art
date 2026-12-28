@@ -17,11 +17,21 @@ I make interactive and sacred art that invites people to find wonder in everyday
 
 A volunteer-run postal service at Burning Man regional events.
 
+<figure style="margin:1em 0;">
+<img src="images/web/sparklepony-express-illuminated-sign.jpg" alt="The illuminated Sparklepony Express sign at Firefly" width="753" height="1000" decoding="async" style="display:block; width:100%; max-width:360px; height:auto;">
+<figcaption>Sparklepony Express at Firefly, 2025</figcaption>
+</figure>
+
 <a id="oryx-does-art"></a>
 
 ### [Oryx Does Art](oryx-does-art.md)
 
 Illuminated animal lanterns make quiet places to gather, from jellyfish in the woods to a four-foot cat.
+
+<figure style="margin:1em 0;">
+<img src="images/web/a-friend-in-the-dark-sideburn-with-visitor.jpg" alt="A visitor beside the illuminated cat sculpture A Friend in the Dark at SideBurn" width="750" height="1000" loading="lazy" decoding="async" style="display:block; width:100%; max-width:360px; height:auto;">
+<figcaption>A Friend in the Dark at SideBurn, 2024</figcaption>
+</figure>
 
 <a id="tfl"></a>
 
@@ -40,6 +50,11 @@ Ask a stranger for advice on something you care about, then share a pizza.
 ### [Office Depot](office-depot.md)
 
 An off-grid laser printer in the Vermont woods became the center of four years of communal photocopying rituals.
+
+<figure style="margin:1em 0;">
+<img src="images/web/office-depot-the-replicator.jpg" alt="The Replicator printer in its woodland installation" width="750" height="1000" loading="lazy" decoding="async" style="display:block; width:100%; max-width:360px; height:auto;">
+<figcaption>The Replicator at Firefly, 2023</figcaption>
+</figure>
 
 ## More
 
