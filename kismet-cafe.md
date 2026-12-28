@@ -2,7 +2,7 @@
 title: "Kismet Café"
 ---
 
-[Back to the portfolio](index.md#)kismet-cafe)
+[Back to the portfolio](index.md#kismet-cafe)
 
 # Kismet Café
 
