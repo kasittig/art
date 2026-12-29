@@ -27,6 +27,29 @@ Each year featured newly fabricated signage, a reimagined physical layout, and a
 * **2024 — The 1990s (Numbers):** Unto every soul was given $1,000 freely, yet none were compelled to trade. A Magic 8 Ball, a dartboard, and dice ruled a simple woodland [Stock Exchange](stock-exchange-rules.md), and participation was voluntary, wherein dollars had no real value but **BUG** went to $0 after the effigy lit on fire.
 * **2025 — The 2000s (Revelation):** We took no thought for the Y2K bug and were rewarded with salvation. Now free from professional responsibilities, the financial system, and remembering to photograph our art, only The Replicator in her purified temple remains.
 
+<details>
+<summary>2024 — Firefly Stock Exchange signs and paperwork</summary>
+
+<p>Opening a brokerage account required a name, an address and a solemn declaration that you were not a robot.</p>
+
+<img src="images/web/ffse-logo.png" alt="Firefly Stock Exchange logo with five upward arrows" width="1250" height="1250" loading="lazy" decoding="async" style="width:100%; max-width:200px; height:auto; vertical-align:middle;">
+<img src="images/web/office-company-values.png" alt="Office Depot company values poster headed We do capitalism differently" width="1159" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:360px; height:auto; vertical-align:middle;">
+
+<ul>
+<li><a href="materials/office-depot/exchange-sign.pdf">Stock Exchange sign (PDF)</a></li>
+<li><a href="materials/office-depot/new-account.pdf">New account requests (PDF)</a></li>
+<li><a href="materials/office-depot/trade-orders.pdf">Buy and sell orders (PDF)</a></li>
+</ul>
+
+</details>
+
+<details>
+<summary>2025 — Kenbuxx</summary>
+
+<img src="images/web/office-kenbuxx.png" alt="Sheet of ten illustrated bills, one for each of the Ten Principles" width="816" height="1056" loading="lazy" decoding="async" style="width:100%; max-width:580px; height:auto; vertical-align:middle;">
+
+</details>
+
 <style>
   details img {
     max-width: 400px;

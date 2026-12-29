@@ -23,12 +23,37 @@ Shepherded a beloved participatory postal service from an unsustainable, shift-d
 - [Firefly 2025 map with post offices (PDF)](materials/sparklepony-express/firefly-2025-post-office-map.pdf)
 - [Firefly 2025 route map (PNG)](materials/sparklepony-express/firefly-2025-route-map.png)
 
+<details>
+<summary>Firefly 2025 — signs, stickers and mail instructions</summary>
+
+<p>The sign by day and by night, followed by the sticker design.</p>
+
+<img src="images/web/sparklepony-day.png" alt="Pink and white winged pony sign" width="1250" height="1068" loading="lazy" decoding="async" style="width:100%; max-width:185px; height:auto; vertical-align:middle;">
+<img src="images/web/sparklepony-night.png" alt="Gold and black nighttime sign design" width="1250" height="1068" loading="lazy" decoding="async" style="width:100%; max-width:185px; height:auto; vertical-align:middle;">
+<img src="images/web/sparklepony-sticker.png" alt="Blue Sparklepony Express sticker with a red border" width="818" height="724" loading="lazy" decoding="async" style="width:100%; max-width:185px; height:auto; vertical-align:middle;">
+
+<p>Anyone could take a letter out of a mailbox and try to deliver it. Mail that needed extra help went back to headquarters for sorting.</p>
+
+<img src="images/web/sparklepony-sorting.png" alt="Sorting placards for undeliverable mail, default world addresses and missing postage" width="728" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:210px; height:auto; vertical-align:middle;">
+
+<a href="materials/sparklepony-express/mail-instructions.pdf">Sending, delivering and sorting mail (PDF)</a>
+
+</details>
+
+## Hummingbird Express
+
+At PortalBurn in 2024, the mail traveled by hummingbird. I thought I’d give each event its own name, mascot and visual identity. After discovering just how much work that entailed, I settled on a single traveling pony.
+
+<img src="images/web/hummingbird-express.png" alt="Hummingbird in flight among four stars inside a circular border" width="778" height="778" loading="lazy" decoding="async" style="width:100%; max-width:220px; height:auto; vertical-align:middle;">
+
+[Hummingbird Express sticker sheet (PDF)](materials/sparklepony-express/hummingbird-stickers.pdf)
+
 ## Appearances
 * Firefly (2023, 2024, 2025)
 * Frostburn (2026)
 * Luna Burn (2026\*\*)
 * NECTR (2024, 2025, 2026\*)
-* PortalBurn (2024)
+* PortalBurn (2024, as Hummingbird Express)
 
 *\*Led by collaborator.*
 

@@ -2,7 +2,7 @@
 title: Firefly Stock Exchange Rules
 ---
 
-[Back to Office Depot](index.md#)office-depot)
+[Back to Office Depot](office-depot.md)
 
 # Firefly Stock Exchange
 

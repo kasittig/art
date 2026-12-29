@@ -35,7 +35,7 @@ Illuminated animal lanterns make quiet places to gather, from jellyfish in the w
 
 <a id="tfl"></a>
 
-### The Flamingo Lounge
+### [The Flamingo Lounge](flamingo-lounge.md)
 
 An acoustic performance space in Chatham, New Hampshire. September 2025.
 
@@ -70,4 +70,4 @@ An off-grid laser printer in the Vermont woods became the center of four years o
 
 [Back to Top](#top) · [Email](mailto:oryxdoesart@gmail.com)
 
-Codex, Karen’s AI intern, helped prepare images, format archival materials, build and deploy the site, and verify its live links. [See all contributors](CONTRIBUTORS.md).
+Codex, Karen’s AI intern, helped conduct archival research, prepare images, format archival materials, build and deploy the site, and verify its live links. [See all contributors](CONTRIBUTORS.md).

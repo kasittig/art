@@ -20,6 +20,30 @@ Fabricated a series of hollow, illuminated waxed canvas and plywood animal lante
 
 </details>
 
+<details>
+<summary>A Friend in the Dark — building the cat</summary>
+
+<p>The cat family, from the smallest paper model to the full-size figure.</p>
+
+<img src="images/web/cat-prototypes.jpg" alt="A row of faceted cats in several sizes on a worktable" width="1250" height="938" loading="lazy" decoding="async" style="width:100%; max-width:560px; height:auto; vertical-align:middle;">
+
+<p>A paper head and a test fit of the numbered panels.</p>
+
+<img src="images/web/cat-paper-head.jpg" alt="White folded cat head with open eye sockets" width="1125" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:280px; height:auto; vertical-align:middle;">
+<img src="images/web/cat-dry-fit.jpg" alt="Numbered panels fitted together around the ears and face" width="1125" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:280px; height:auto; vertical-align:middle;">
+
+</details>
+
+<details>
+<summary>Bee Together — paper models</summary>
+
+<p>Even the little paper bees have honeycomb wings.</p>
+
+<img src="images/web/bee-handheld.jpg" alt="A striped model bee held in one hand" width="1125" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:280px; height:auto; vertical-align:middle;">
+<img src="images/web/bee-pair.jpg" alt="Two model bees hanging in front of a window" width="1125" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:280px; height:auto; vertical-align:middle;">
+
+</details>
+
 - [Read the first-year memorial post](memorial-post-2024.md)
 - [Read the year-three essay](cat-year-three-essay.md)
 
