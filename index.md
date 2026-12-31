@@ -22,6 +22,12 @@ A volunteer-run postal service at Burning Man regional events.
 <figcaption>Sparklepony Express at Firefly, 2025</figcaption>
 </figure>
 
+<a id="holodeck"></a>
+
+### [The Holodeck](holodeck.md)
+
+One card. Two Catherines. [Try delivering the mail](materials/holodeck/play.html) in a playable rehearsal for Sparklepony Express.
+
 <a id="oryx-does-art"></a>
 
 ### [Oryx Does Art](oryx-does-art.md)

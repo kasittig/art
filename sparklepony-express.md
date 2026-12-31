@@ -9,6 +9,8 @@ title: "Sparklepony Express"
 
 Shepherded a beloved participatory postal service from an unsustainable, shift-dependent centralized model into a self-sustaining, distributed peer-to-peer network. By designing a lightweight asynchronous delivery protocol, recruiting volunteer postmasters across 8+ regional events, and co-running an annual community postcard art competition, the network grew into a resilient community ritual capable of running independently even at events I do not attend.
 
+[Practice delivering a papergram in The Holodeck](holodeck.md)
+
 <details>
 <summary>Project photos</summary>
 
