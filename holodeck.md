@@ -13,13 +13,13 @@ Where does it go?
 
 **[Play Where Does It Go?](materials/holodeck/play.html)**
 
-You’re Alex, a volunteer carrier for [Sparklepony Express](sparklepony-express.md). Type `look in postbox` and press Enter. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
+You’re Alex, a volunteer carrier for [Sparklepony Express](sparklepony-express.md). Type `look in postbox` and press Enter. Try `look at card` to check the signature. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
 
 ## A rehearsal for a real post office
 
 The Holodeck lets me try out the rules of a participatory artwork before I set up the tables. I write the objects and rules in Inform 7, a language for interactive fiction. Then I can play the part of a visitor, watch an agent try its own ideas, or ask a program to check the results of hundreds of moves.
 
-In this first rehearsal, the computer can tell which Catherine you gave the card to. It has no way of knowing which Catherine the sender meant.
+Both Catherines lent someone a pen. Who knows the sender? Ask each of them, then type `recall` to see what you’ve learned.
 
 ## Try the toolkit
 
