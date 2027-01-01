@@ -16,6 +16,14 @@ Where does it go?
 
 You’re a volunteer carrier for [Sparklepony Express]({{ '/sparklepony-express.html' | relative_url }}). Type `read addressed papergram` and press Enter. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
 
+## Lesson 0001 · Hello World
+
+**[Play Hello World]({{ '/holodeck/play.html' | relative_url }}#HELLO-WORLD)**
+
+Take a papergram and write a message to yourself. Try `take papergram`, then `write Hello World! on papergram`. Write again and your first words stay on the page. What happens if you turn it over, put it in the postbox and take it back out?
+
+Type `moves` for ideas. To practice with just the postbox, start with [Lesson 0000]({{ '/holodeck/play.html' | relative_url }}#0000).
+
 ## A rehearsal for a real post office
 
 The Holodeck lets me try out the rules of a participatory artwork before I set up the tables. I write the objects and rules in Inform 7, a language for interactive fiction. Then I can play the part of a visitor, watch an agent try its own ideas, or ask a program to check the results of hundreds of moves.
@@ -26,7 +34,7 @@ What clues did the sender leave? Try asking each Catherine about something menti
 
 The postal story implements parts of CHN RFCs 1–3. They describe what makes a papergram header valid, how carriers forward packets and how people resolve addresses.
 
-[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.2/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
+[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.3/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
 
 ## Try the toolkit
 
