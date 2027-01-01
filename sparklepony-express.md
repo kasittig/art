@@ -7,9 +7,9 @@ title: "Sparklepony Express"
 # Sparklepony Express (2023–Present)
 *8+ Burning Man Regional Events*
 
-Shepherded a beloved participatory postal service from an unsustainable, shift-dependent centralized model into a self-sustaining, distributed peer-to-peer network. By designing a lightweight asynchronous delivery protocol, recruiting volunteer postmasters across 8+ regional events, and co-running an annual community postcard art competition, the network grew into a resilient community ritual capable of running independently even at events I do not attend.
+The Sparklepony Express is my attempt to create a safe, rewarding, adaptable environment where humans and computers can learn to work together through play. One of the places that we can do that is in The Holodeck, a simulation where humans and virtual agents play by the same rules and work toward a shared goal. My hope is that, through playing with this toy example, we will all get better at communicating in our day-to-day lives.
 
-[Practice delivering a papergram in The Holodeck](holodeck/)
+Currently, we are learning to deliver the mail. [Practice delivering a papergram in The Holodeck](holodeck/)
 
 <details>
 <summary>Project photos</summary>
@@ -26,7 +26,7 @@ Shepherded a beloved participatory postal service from an unsustainable, shift-d
 - [Firefly 2025 route map (PNG)](materials/sparklepony-express/firefly-2025-route-map.png)
 
 <details>
-<summary>Firefly 2025 — signs, stickers and mail instructions</summary>
+<summary>Firefly 2025 — signs and stickers</summary>
 
 <p>The sign by day and by night, followed by the sticker design.</p>
 
@@ -37,8 +37,6 @@ Shepherded a beloved participatory postal service from an unsustainable, shift-d
 <p>Anyone could take a letter out of a mailbox and try to deliver it. Mail that needed extra help went back to headquarters for sorting.</p>
 
 <img src="images/web/sparklepony-sorting.png" alt="Sorting placards for undeliverable mail, default world addresses and missing postage" width="728" height="1500" loading="lazy" decoding="async" style="width:100%; max-width:210px; height:auto; vertical-align:middle;">
-
-<a href="materials/sparklepony-express/mail-instructions.pdf">Sending, delivering and sorting mail (PDF)</a>
 
 </details>
 
