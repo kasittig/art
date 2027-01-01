@@ -12,7 +12,7 @@ A postcard is addressed to Catherine. You call out, “Who’s Catherine?” Two
 
 Where does it go?
 
-**[Play Where Does It Go?]({{ '/materials/holodeck/play.html' | relative_url }})**
+**[Play Where Does It Go?]({{ '/holodeck/play.html' | relative_url }})**
 
 You’re Alex, a volunteer carrier for [Sparklepony Express]({{ '/sparklepony-express.html' | relative_url }}). Type `look in postbox` and press Enter. Try `look at card` to check the signature. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
 
@@ -24,7 +24,7 @@ Both Catherines lent someone a pen. Who knows the sender? Ask each of them, then
 
 ## Try the toolkit
 
-[Download The Holodeck (ZIP)]({{ '/materials/holodeck/holodeck.zip' | relative_url }}) · [Source and instructions on GitHub](https://github.com/kasittig/holodeck)
+[Download The Holodeck (ZIP)]({{ '/holodeck/holodeck.zip' | relative_url }}) · [Source and instructions on GitHub](https://github.com/kasittig/holodeck)
 
 The download includes the offline game, Inform 7 source and tools for macOS. Open `play.html` to play offline. The optional watch mode sends the fictional play transcript to Codex using your own account. The browser game doesn’t use Codex.
 
