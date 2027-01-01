@@ -22,6 +22,12 @@ The Holodeck lets me try out the rules of a participatory artwork before I set u
 
 What clues did the sender leave? Try asking each Catherine about something mentioned in the letter.
 
+## Which standards does it use?
+
+The postal story implements parts of CHN RFCs 1–3. They describe what makes a papergram header valid, how carriers forward packets and how people resolve addresses.
+
+[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
+
 ## Try the toolkit
 
 [Download The Holodeck (ZIP)]({{ '/holodeck/holodeck.zip' | relative_url }}) · [Source and instructions on GitHub](https://github.com/kasittig/holodeck)
