@@ -12,9 +12,9 @@ A letter is addressed to Catherine. You call out, “Who’s Catherine?” Two p
 
 Where does it go?
 
-**[Play Where Does It Go?]({{ '/holodeck/play.html' | relative_url }})**
+**[Play Where Does It Go?]({{ '/holodeck/play.html' | relative_url }}#CATHERINE)**
 
-You’re Alex, a volunteer carrier for [Sparklepony Express]({{ '/sparklepony-express.html' | relative_url }}). Type `read addressed papergram` and press Enter. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
+You’re a volunteer carrier for [Sparklepony Express]({{ '/sparklepony-express.html' | relative_url }}). Type `read addressed papergram` and press Enter. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
 
 ## A rehearsal for a real post office
 
@@ -26,7 +26,7 @@ What clues did the sender leave? Try asking each Catherine about something menti
 
 The postal story implements parts of CHN RFCs 1–3. They describe what makes a papergram header valid, how carriers forward packets and how people resolve addresses.
 
-[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
+[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.2/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
 
 ## Try the toolkit
 
