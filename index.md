@@ -24,7 +24,7 @@ A volunteer-run postal service at Burning Man regional events.
 
 <a id="holodeck"></a>
 
-### [The Holodeck](holodeck.md)
+### [The Holodeck](holodeck/)
 
 One card. Two Catherines. [Try delivering the mail](materials/holodeck/play.html) in a playable rehearsal for Sparklepony Express.
 
