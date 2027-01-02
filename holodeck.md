@@ -24,6 +24,14 @@ Take a papergram and write a message to yourself. Try `take papergram`, then `wr
 
 Type `moves` for ideas. To practice with just the postbox, start with [Lesson 0000]({{ '/holodeck/play.html' | relative_url }}#0000).
 
+## Lesson 0002 · Addressing
+
+[Play Addressing]({{ '/holodeck/play.html' | relative_url }}#ADDRESS). Try `take papergram`, then `address papergram to Alice Smith`. Turn it over and see which side carries the address.
+
+## Lesson 0003 · Sending Your Papergram
+
+[Start Sending Your Papergram]({{ '/holodeck/play.html' | relative_url }}#0003). The Computer Postmate starts with one blank papergram. The Human Postmate keeps the addressed card from Lesson 0002. How will you know when the message has arrived?
+
 ## A rehearsal for a real post office
 
 The Holodeck lets me try out the rules of a participatory artwork before I set up the tables. I write the objects and rules in Inform 7, a language for interactive fiction. Then I can play the part of a visitor, watch an agent try its own ideas, or ask a program to check the results of hundreds of moves.
@@ -34,7 +42,7 @@ What clues did the sender leave? Try asking each Catherine about something menti
 
 The postal story implements parts of CHN RFCs 1–3. They describe what makes a papergram header valid, how carriers forward packets and how people resolve addresses.
 
-[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.3/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
+[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.4/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
 
 ## Try the toolkit
 
