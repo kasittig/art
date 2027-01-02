@@ -16,6 +16,8 @@ Where does it go?
 
 You’re a volunteer carrier for [Sparklepony Express]({{ '/sparklepony-express.html' | relative_url }}). Type `read addressed papergram` and press Enter. Try `help` if you get stuck. You can start over whenever you like. The story runs in your browser without an account.
 
+[Open the player]({{ '/holodeck/play.html' | relative_url }}) and choose **New Journey** to carry the same papergram through lessons 0001–0003. Choose **Resume** to pick up where you left off in this browser. The links below start individual lessons and leave your saved journey alone.
+
 ## Lesson 0001 · Hello World
 
 **[Play Hello World]({{ '/holodeck/play.html' | relative_url }}#HELLO-WORLD)**
@@ -32,6 +34,12 @@ Type `moves` for ideas. To practice with just the postbox, start with [Lesson 00
 
 [Start Sending Your Papergram]({{ '/holodeck/play.html' | relative_url }}#SEND). The Computer Postmate starts with one blank papergram. The Human Postmate keeps the addressed card from Lesson 0002. How will you know when the message has arrived?
 
+## Lesson 0004 · Delivering Your Papergram
+
+**[Play Delivering Your Papergram]({{ '/holodeck/play.html' | relative_url }}#0004)**
+
+A stamped papergram is waiting in the postbox. Try `take papergram from postbox`, then `read papergram`. Both Catherines are teachers. What could you ask them to find out who should get the note?
+
 ## A rehearsal for a real post office
 
 The Holodeck lets me try out the rules of a participatory artwork before I set up the tables. I write the objects and rules in Inform 7, a language for interactive fiction. Then I can play the part of a visitor, watch an agent try its own ideas, or ask a program to check the results of hundreds of moves.
@@ -42,7 +50,7 @@ What clues did the sender leave? Try asking each Catherine about something menti
 
 The postal story implements parts of CHN RFCs 1–3. They describe what makes a papergram header valid, how carriers forward packets and how people resolve addresses.
 
-[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-01.4/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
+[Read the RFCs for this build (PDF)](https://github.com/kasittig/holodeck/releases/download/2027-01-02/proceedings.pdf) · [Release log and implementation notes](https://github.com/kasittig/holodeck/releases)
 
 ## Try the toolkit
 
