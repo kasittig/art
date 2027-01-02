@@ -30,7 +30,7 @@ Type `moves` for ideas. To practice with just the postbox, start with [Lesson 00
 
 ## Lesson 0003 · Sending Your Papergram
 
-[Start Sending Your Papergram]({{ '/holodeck/play.html' | relative_url }}#0003). The Computer Postmate starts with one blank papergram. The Human Postmate keeps the addressed card from Lesson 0002. How will you know when the message has arrived?
+[Start Sending Your Papergram]({{ '/holodeck/play.html' | relative_url }}#SEND). The Computer Postmate starts with one blank papergram. The Human Postmate keeps the addressed card from Lesson 0002. How will you know when the message has arrived?
 
 ## A rehearsal for a real post office
 
